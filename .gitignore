@@ -1,0 +1,26 @@
+# Logs
+logs/
+*.log
+
+# Test outputs
+test-output/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Local configuration (keep example files)
+config.local.sh
+.env.local
